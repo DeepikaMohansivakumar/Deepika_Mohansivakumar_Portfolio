@@ -2,13 +2,13 @@ import { Github, Linkedin, Mail } from 'lucide-react'
 
 export default function Footer() {
   return (
-    <footer className="border-t border-black/10 py-8 dark:border-white/10">
+    <footer className="border-t border-[#20231f]/10 bg-[#20231f] py-7 text-[#f5f3ed]">
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-6 text-center sm:flex-row sm:justify-between">
         <div className="space-y-2">
-          <p className="font-mono text-xs text-slate-500 dark:text-slate-400">
+          <p className="font-mono text-xs text-[#b8beae]">
             Designed &amp; developed by Deepika Mohansivakumar © {new Date().getFullYear()}
           </p>
-          <p className="font-display text-sm font-semibold text-ink dark:text-white">
+          <p className="text-sm font-semibold text-[#f5f3ed]">
             Thank you for visiting my profile
           </p>
         </div>

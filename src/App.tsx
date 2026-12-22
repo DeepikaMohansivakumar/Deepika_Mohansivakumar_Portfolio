@@ -1,5 +1,3 @@
-import { useTheme } from './hooks/useTheme'
-import AnimatedBackground from './components/AnimatedBackground'
 import ScrollProgress from './components/ScrollProgress'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
@@ -8,26 +6,27 @@ import Skills from './components/Skills'
 import Projects from './components/Projects'
 import Experience from './components/Experience'
 import Education from './components/Education'
-import Courses from './components/Courses'
+import Achievements from './components/Achievements'
+import Certifications from './components/Certifications'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 
 export default function App() {
-  useTheme()
-
   return (
-    <div className="relative min-h-screen overflow-x-hidden">
-      <AnimatedBackground />
+    <div className="min-h-screen overflow-x-hidden bg-[#f5f3ed] text-[#20231f]">
       <ScrollProgress />
       <Navbar />
-      <main className="pt-20">
+      <main>
         <Hero />
         <About />
         <Skills />
         <Projects />
-        <Experience />
-        <Education />
-        <Courses />
+        <div className="bg-[#ebece6]">
+          <Experience />
+          <Education />
+        </div>
+        <Achievements />
+        <Certifications />
         <Contact />
       </main>
       <Footer />

@@ -1,76 +1,71 @@
-import { useEffect, useRef, useState } from 'react'
-import { motion, useInView } from 'framer-motion'
-
-interface Stat {
-  value: number
-  decimals?: number
-  suffix?: string
-  label: string
-}
-
-const STATS: Stat[] = [
-  { value: 9.22, decimals: 2, label: 'CGPA' },
-  { value: 2, suffix: '', label: 'Major Projects' },
-  { value: 1, label: 'Internship' },
-  { value: 10, suffix: '+', label: 'Technologies Learned' },
-]
-
-function Counter({ value, decimals = 0, suffix = '' }: Stat) {
-  const ref = useRef<HTMLSpanElement>(null)
-  const inView = useInView(ref, { once: true, margin: '-40px' })
-  const [display, setDisplay] = useState(0)
-
-  useEffect(() => {
-    if (!inView) return
-    const duration = 1200
-    const start = performance.now()
-    const step = (now: number) => {
-      const progress = Math.min((now - start) / duration, 1)
-      setDisplay(value * progress)
-      if (progress < 1) requestAnimationFrame(step)
-    }
-    requestAnimationFrame(step)
-  }, [inView, value])
-
-  return (
-    <span ref={ref} className="gradient-text font-display text-4xl font-bold sm:text-5xl">
-      {display.toFixed(decimals)}
-      {suffix}
-    </span>
-  )
-}
+import { motion } from 'framer-motion'
+import { GraduationCap, Users } from 'lucide-react'
 
 export default function Achievements() {
   return (
-    <section id="achievements" className="py-28">
-      <div className="mx-auto max-w-5xl px-6">
-        <motion.div
-          initial={{ opacity: 0, y: 24 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 0.6 }}
-          className="mb-12"
-        >
-          <p className="section-label mb-3">Achievements</p>
-          <h2 className="font-display text-3xl font-bold text-ink sm:text-4xl dark:text-white">By the numbers</h2>
-        </motion.div>
+    <section id="achievements" className="py-24 sm:py-32">
+      <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
+        <p className="eyebrow mb-5">06 / Achievements</p>
+        <h2 className="section-title">Consistency, curiosity and milestones that shape my journey.</h2>
+        <div className="mt-12 grid gap-4 lg:grid-cols-[1.25fr_0.75fr]">
+          <motion.article
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            className="card card-hover min-h-72 rounded-2xl p-7 sm:p-9"
+          >
+            <div className="flex items-start justify-between gap-6">
+              <span className="font-mono text-xs text-[#777f70]">01</span>
+              <GraduationCap size={24} strokeWidth={1.5} className="shrink-0 text-[#717b69]" />
+            </div>
+            <div className="mt-12 sm:mt-16">
+              <p className="eyebrow">Academic Topper</p>
+              <h3 className="mt-4 max-w-xl text-3xl font-semibold leading-tight sm:text-4xl">Paavai Engineering College</h3>
+              <p className="mt-4 text-sm leading-7 text-[#62675f]">
+                B.E. Computer Science and Engineering (AI &amp; ML)
+              </p>
+              <div className="mt-6 flex flex-wrap gap-x-8 gap-y-3 border-t border-[#20231f]/10 pt-5">
+                <div>
+                  <p className="text-xs text-[#777b73]">Academic Batch</p>
+                  <p className="mt-1 font-mono text-sm text-[#20231f]">2023–2027</p>
+                </div>
+                <div>
+                  <p className="text-xs text-[#777b73]">CGPA</p>
+                  <p className="mt-1 font-mono text-sm text-[#20231f]">9.20</p>
+                </div>
+                <div>
+                  <p className="text-xs text-[#777b73]">Recognition</p>
+                  <p className="mt-1 text-sm font-semibold text-[#20231f]">Academic Topper</p>
+                </div>
+              </div>
+            </div>
+          </motion.article>
 
-        <div className="grid grid-cols-2 gap-6 sm:grid-cols-4">
-          {STATS.map((stat, i) => (
-            <motion.div
-              key={stat.label}
-              initial={{ opacity: 0, y: 24 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="glass-card flex flex-col items-center justify-center gap-2 px-4 py-8 text-center"
-            >
-              <Counter {...stat} />
-              <span className="font-mono text-xs uppercase tracking-wide text-slate-500 dark:text-slate-400">
-                {stat.label}
-              </span>
-            </motion.div>
-          ))}
+          <motion.article
+            initial={{ opacity: 0, y: 18 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ delay: 0.06 }}
+            className="card card-hover min-h-72 rounded-2xl p-7 sm:p-9"
+          >
+            <div className="flex items-start justify-between gap-6">
+              <span className="font-mono text-xs text-[#777f70]">02</span>
+              <Users size={24} strokeWidth={1.5} className="shrink-0 text-[#717b69]" />
+            </div>
+            <div className="mt-12 sm:mt-16">
+              <p className="eyebrow">36-Hour Hackathon</p>
+              <h3 className="mt-4 text-2xl font-semibold leading-tight sm:text-3xl">Hack with GDG – Season 3</h3>
+              <p className="mt-5 text-sm leading-7 text-[#62675f]">
+                Organized by Google Developer Groups
+              </p>
+              <p className="mt-1 text-sm leading-7 text-[#62675f]">
+                KSR College of Engineering
+              </p>
+              <p className="mt-6 border-t border-[#20231f]/10 pt-5 text-sm font-semibold text-[#20231f]">
+                Hackathon Participant
+              </p>
+            </div>
+          </motion.article>
         </div>
       </div>
     </section>

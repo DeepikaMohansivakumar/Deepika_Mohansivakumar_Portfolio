@@ -1,100 +1,64 @@
 import { useState, type MouseEvent } from 'react'
+import { Menu, X } from 'lucide-react'
 import { useActiveSection } from '../hooks/useActiveSection'
 
-const SECTIONS = [
+const sections = [
   { id: 'home', label: 'Home' },
   { id: 'about', label: 'About' },
   { id: 'skills', label: 'Skills' },
   { id: 'projects', label: 'Projects' },
-  { id: 'experience', label: 'Experience' },
-  { id: 'education', label: 'Education' },
-  { id: 'courses', label: 'Courses' },
+  { id: 'experience', label: 'Journey' },
+  { id: 'achievements', label: 'Awards' },
   { id: 'contact', label: 'Contact' },
 ]
-const SECTION_IDS = SECTIONS.map((s) => s.id)
 
 export default function Navbar() {
-  const activeId = useActiveSection(SECTION_IDS)
-  const [isMenuOpen, setIsMenuOpen] = useState(false)
+  const [open, setOpen] = useState(false)
+  const active = useActiveSection(sections.map((section) => section.id))
 
-  const getNavbarOffset = () => {
-    if (typeof window === 'undefined') return 80
-    return window.innerWidth < 640 ? 72 : 88
-  }
-
-  const handleSectionClick = (e: MouseEvent<HTMLAnchorElement>, id: string) => {
-    e.preventDefault()
-    setIsMenuOpen(false)
+  const navigate = (event: MouseEvent<HTMLAnchorElement>, id: string) => {
+    event.preventDefault()
+    setOpen(false)
     const target = document.getElementById(id)
-    if (target) {
-      const top = target.getBoundingClientRect().top + window.scrollY - getNavbarOffset()
-      window.scrollTo({ top, behavior: 'smooth' })
-      window.history.replaceState(null, '', `#${id}`)
-    } else {
-      window.location.hash = `#${id}`
-    }
+    if (!target) return
+    const top = target.getBoundingClientRect().top + window.scrollY - 92
+    window.scrollTo({ top, behavior: 'smooth' })
+    window.history.replaceState(null, '', `#${id}`)
   }
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 px-3 py-3 sm:px-4 sm:py-4">
-      <nav className="mx-auto flex w-full items-center justify-between rounded-2xl border border-white/10 bg-slate-950/80 px-3 py-2.5 shadow-[0_12px_40px_rgba(15,23,42,0.28)] backdrop-blur-xl sm:px-4">
-        <a
-          href="#home"
-          className="truncate font-display text-sm font-semibold tracking-tight text-[#F8FAFC] sm:text-base"
-          onClick={(e) => handleSectionClick(e, 'home')}
-        >
-          Deepika Mohansivakumar
+    <header className="fixed left-0 right-0 top-0 z-50 px-4 py-3 sm:px-6">
+      <nav className="mx-auto flex max-w-7xl items-center justify-between rounded-full border border-[#20231f]/10 bg-[#f5f3ed]/95 px-4 py-3 shadow-[0_8px_30px_rgba(32,35,31,0.06)] backdrop-blur-xl sm:px-6">
+        <a href="#home" onClick={(event) => navigate(event, 'home')} className="flex items-center gap-3">
+          <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[#20231f] font-serif text-sm text-white">DM</span>
+          <span className="hidden text-sm font-semibold tracking-tight sm:block">Deepika Mohansivakumar</span>
         </a>
 
-        <button
-          type="button"
-          onClick={() => setIsMenuOpen((prev) => !prev)}
-          className="flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/10 text-xl text-[#F8FAFC] transition hover:bg-white/20 md:hidden"
-          aria-label="Toggle navigation menu"
-        >
-          ⋯
-        </button>
-
-        <ul className="hidden flex-1 items-center justify-center gap-2 md:flex">
-          {SECTIONS.map((s) => (
-            <li key={s.id}>
-              <a
-                href={`#${s.id}`}
-                onClick={(e) => handleSectionClick(e, s.id)}
-                className={`rounded-full px-4 py-2 font-mono text-[11px] uppercase tracking-[0.25em] transition-all duration-200 ${
-                  activeId === s.id
-                    ? 'bg-[#2563EB] text-white shadow-[0_0_20px_rgba(37,99,235,0.18)]'
-                    : 'text-[#F8FAFC] hover:bg-[rgba(56,189,248,0.12)] hover:text-[#38BDF8]'
-                }`}
-              >
-                {s.label}
-              </a>
-            </li>
+        <div className="hidden items-center gap-6 lg:flex">
+          {sections.map((section) => (
+            <a key={section.id} href={`#${section.id}`} onClick={(event) => navigate(event, section.id)}
+              className={`nav-link text-xs font-semibold ${active === section.id ? 'active text-[#20231f]' : 'text-[#74786f]'}`}>
+              {section.label}
+            </a>
           ))}
-        </ul>
+        </div>
 
-        {isMenuOpen && (
-          <div className="absolute left-3 right-3 top-full mt-2 rounded-2xl border border-white/10 bg-slate-900/95 p-3 shadow-2xl md:hidden">
-            <ul className="flex flex-col gap-2">
-              {SECTIONS.map((s) => (
-                <li key={s.id}>
-                  <a
-                    href={`#${s.id}`}
-                    onClick={(e) => handleSectionClick(e, s.id)}
-                    className={`flex rounded-full px-4 py-2 text-sm font-medium transition ${
-                      activeId === s.id
-                        ? 'bg-[#2563EB] text-white'
-                        : 'text-slate-200 hover:bg-white/10 hover:text-[#38BDF8]'
-                    }`}
-                  >
-                    {s.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
+        <button type="button" onClick={() => setOpen((value) => !value)} className="flex h-9 w-9 items-center justify-center lg:hidden"
+          aria-label="Toggle navigation" aria-expanded={open}>
+          {open ? <X size={20} /> : <Menu size={20} />}
+        </button>
       </nav>
+
+      {open && (
+        <div className="mx-auto mt-2 max-w-7xl rounded-2xl border border-[#20231f]/10 bg-[#f5f3ed] p-3 shadow-xl lg:hidden">
+          {sections.map((section) => (
+            <a key={section.id} href={`#${section.id}`} onClick={(event) => navigate(event, section.id)}
+              className={`block rounded-xl px-4 py-3 text-sm font-medium ${active === section.id ? 'bg-[#e6e8df] text-[#20231f]' : 'text-[#74786f]'}`}>
+              {section.label}
+            </a>
+          ))}
+        </div>
+      )}
     </header>
   )
 }

@@ -3,22 +3,26 @@ import type { SkillGroup } from '../types'
 export const skillGroups: SkillGroup[] = [
   {
     category: 'Programming',
-    items: ['Python', 'Java', 'C++', 'C'],
+    items: ['Java', 'Python'],
   },
-    {
-    category: 'Web Development',
-    items: ['HTML', 'CSS', 'JavaScript', 'React.js', 'Flask', 'Bootstrap', 'AJAX'],
+  {
+    category: 'Frontend',
+    items: ['HTML', 'CSS', 'JavaScript', 'React.js'],
+  },
+  {
+    category: 'Backend',
+    items: ['Flask'],
   },
   {
     category: 'Database',
-    items: ['MySQL', 'MongoDB'],
-  },
-  {
-    category: 'Cloud & APIs',
-    items: ['Cloudinary', 'OpenWeather API', 'Market Price API'],
+    items: ['MySQL', 'MongoDB', 'SQLite'],
   },
   {
     category: 'Tools',
-    items: ['Git', 'GitHub', 'VS Code', 'Jupyter Notebook'],
+    items: ['Git', 'GitHub', 'VS Code'],
+  },
+  {
+    category: 'Other',
+    items: ['Machine Learning', 'REST APIs', 'Blockchain fundamentals'],
   },
 ]

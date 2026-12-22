@@ -5,7 +5,7 @@ export const education: EducationItem[] = [
     school: 'Paavai Engineering College, Namakkal',
     program: 'B.E. Computer Science & Engineering (AI & ML)',
     duration: '2023 — 2027',
-    detail: 'Core subjects: Artificial Intelligence, Machine Learning, Deep Learning, NLP, Data Science, Database Management Systems. Maintaining a CGPA of 9.22 up to the 5th semester.',
+    detail: 'Core subjects: Artificial Intelligence, Machine Learning, Deep Learning, NLP, Data Science, Database Management Systems. Maintaining a CGPA of 9.20 up to the 5th semester.',
   },
   {
     school: 'JSR Higher Secondary School, Madathukulam',

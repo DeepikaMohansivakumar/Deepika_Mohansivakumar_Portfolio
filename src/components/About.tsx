@@ -1,16 +1,16 @@
 import { motion } from 'framer-motion'
-import { GraduationCap, Sparkles, Target, Users } from 'lucide-react'
+import { BrainCircuit, Code2, RefreshCcw, Users } from 'lucide-react'
 
 const traits = [
-  { icon: Target, label: 'Solving real-world problems with AI' },
-  { icon: Sparkles, label: 'Strong analytical thinking' },
-  { icon: GraduationCap, label: 'Fast learner' },
-  { icon: Users, label: 'Team player' },
+  { icon: BrainCircuit, label: 'Analytical and problem-solving skills' },
+  { icon: Code2, label: 'Software development and technical learning' },
+  { icon: RefreshCcw, label: 'Adaptability and continuous improvement' },
+  { icon: Users, label: 'Collaboration and teamwork' },
 ]
 
 export default function About() {
   return (
-    <section id="about" className="py-24 sm:py-28">
+    <section id="about" className="border-y border-[#20231f]/10 py-24 sm:py-32">
       <div className="mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
@@ -18,13 +18,11 @@ export default function About() {
           viewport={{ once: true, margin: '-80px' }}
           transition={{ duration: 0.6 }}
         >
-          <p className="section-label mb-3">About</p>
-          <h2 className="font-display text-3xl font-bold text-ink sm:text-4xl dark:text-white">
-            Final-year engineer, building toward an AI career
-          </h2>
+          <p className="eyebrow mb-5">01 / About</p>
+          <h2 className="section-title max-w-5xl">Curious by nature.<br /><span className="italic text-[#717b69]">Driven to build meaningful technology.</span></h2>
         </motion.div>
 
-        <div className="mt-10 grid grid-cols-1 gap-8 sm:mt-12 sm:gap-10 lg:grid-cols-[1.3fr_1fr]">
+        <div className="mt-12 grid grid-cols-1 gap-10 lg:grid-cols-[1.25fr_0.75fr]">
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -32,17 +30,19 @@ export default function About() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="space-y-5 text-slate-600 dark:text-slate-300"
           >
-            <p>
-              I'm a final-year B.E. Computer Science &amp; Engineering (AI &amp; ML) student at Paavai Engineering
-              College, currently maintaining a CGPA of <strong className="text-ink dark:text-white">9.22</strong>.
+            <p className="text-lg leading-8 text-[#50554d] sm:text-xl">
+              I’m a Computer Science &amp; Engineering (AI &amp; ML) graduate-in-progress at Paavai Engineering College,
+              with a strong interest in software development and emerging technologies.
             </p>
-            <p>
-              I'm passionate about Artificial Intelligence, Machine Learning, Deep Learning, NLP, and full-stack
-              development — and I'm especially drawn to using AI to solve real-world problems, from accessibility
-              (sign-language recognition) to agriculture (direct farmer-to-buyer marketplaces).
+            <p className="text-base leading-8 text-[#777b73]">
+              I enjoy building practical solutions that combine problem-solving, intelligent systems and full-stack development.
+              Through academic projects and continuous learning, I’m developing my skills in designing, developing and improving
+              applications that address real-world challenges.
             </p>
-            <p>
-              I'm currently looking for <strong className="text-ink dark:text-white">Internship</strong> opportunities where I can keep learning while contributing to real products.
+            <p className="text-base leading-8 text-[#777b73]">
+              I’m passionate about exploring new technologies, strengthening my technical expertise and collaborating with
+              others to turn ideas into impactful solutions. I’m currently seeking opportunities to contribute to real-world
+              projects and grow as a software engineer.
             </p>
           </motion.div>
 
