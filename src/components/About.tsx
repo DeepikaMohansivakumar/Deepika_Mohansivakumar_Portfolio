@@ -14,9 +14,9 @@ export default function About() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <motion.div initial={{ opacity: 0, y: 22 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, margin: '-80px' }} transition={{ duration: 0.65 }}>
           <p className="eyebrow mb-8">01 / About</p>
-          <h2 className="display-font max-w-5xl text-[clamp(3.2rem,7.8vw,7.7rem)] leading-[0.87] tracking-[-0.055em]">
+          <h2 className="display-font section-title max-w-5xl">
             Curious by nature.
-            <span className="block pl-[7vw] pt-3 italic text-[#75816c]">Driven to build meaningful technology.</span>
+            <span className="block pl-[5vw] pt-2 italic text-[#75816c]">Driven to build meaningful technology.</span>
           </h2>
         </motion.div>
 

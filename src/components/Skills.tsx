@@ -8,7 +8,7 @@ export default function Skills() {
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
             <p className="eyebrow mb-7">02 / Skills</p>
-            <h2 className="display-font text-[clamp(3.5rem,7vw,7rem)] leading-[0.85] tracking-[-0.05em]">
+            <h2 className="display-font section-title">
               A growing<br /><span className="italic text-[#75816c]">toolkit.</span>
             </h2>
             <p className="mt-8 max-w-sm text-sm leading-7 text-[#6d7268]">

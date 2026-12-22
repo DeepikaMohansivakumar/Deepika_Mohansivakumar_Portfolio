@@ -9,7 +9,7 @@ export default function Experience() {
         <div className="grid gap-8 sm:grid-cols-[0.8fr_1.2fr] sm:items-end">
           <div>
             <p className="eyebrow eyebrow-dark mb-7">04 / Experience</p>
-            <h2 className="display-font text-[clamp(3.5rem,7vw,7rem)] leading-[0.86] tracking-[-0.05em]">Learning<br /><span className="italic text-[#aab69d]">in practice.</span></h2>
+            <h2 className="display-font section-title">Learning<br /><span className="italic text-[#aab69d]">in practice.</span></h2>
           </div>
           <p className="max-w-sm text-sm leading-7 text-[#b8beb3] sm:justify-self-end">
             Early professional experience building responsive interfaces and learning through hands-on collaboration.

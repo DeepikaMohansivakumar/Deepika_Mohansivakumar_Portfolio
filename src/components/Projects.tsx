@@ -75,7 +75,7 @@ export default function Projects() {
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-14 flex flex-col justify-between gap-6 sm:mb-20 sm:flex-row sm:items-end">
           <div>
             <p className="eyebrow mb-7">03 / Selected work</p>
-            <h2 className="display-font text-[clamp(3.5rem,7.5vw,7.5rem)] leading-[0.85] tracking-[-0.055em]">Ideas made<br /><span className="italic text-[#75816c]">tangible.</span></h2>
+            <h2 className="display-font section-title">Ideas made<br /><span className="italic text-[#75816c]">tangible.</span></h2>
           </div>
           <p className="max-w-xs text-sm leading-7 text-[#74786f] sm:pb-2">
             Projects exploring software, emerging technologies and human-centred problem solving.

@@ -24,6 +24,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 
 .display-font { font-family: "DM Serif Display", Georgia, serif; }
+.section-title {
+  font-size: clamp(2.8rem, 5.25vw, 5.5rem);
+  line-height: 0.94;
+  letter-spacing: -0.05em;
+  text-wrap: pretty;
+}
 .eyebrow {
   color: #75816c;
   font-size: 0.66rem;

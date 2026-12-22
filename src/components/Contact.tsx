@@ -23,7 +23,7 @@ export default function Contact() {
       <div className="mx-auto grid max-w-7xl gap-14 px-5 sm:px-8 lg:grid-cols-[0.85fr_1.15fr] lg:px-12">
         <div>
           <p className="eyebrow mb-5 !text-[#b8beae]">08 / Contact</p>
-          <h2 className="display-font text-6xl leading-[0.92] tracking-tight sm:text-7xl">Let’s start<br /><span className="italic text-[#b8beae]">a conversation.</span></h2>
+          <h2 className="display-font section-title">Let’s start<br /><span className="italic text-[#b8beae]">a conversation.</span></h2>
           <div className="mt-10 space-y-3 text-sm text-[#d1d4ca]">
             <a href="mailto:deepika.mohansivakumar2006@gmail.com" className="flex items-center gap-3 hover:text-white"><Mail size={16} /> deepika.mohansivakumar2006@gmail.com</a>
             <a href="https://www.linkedin.com/in/deepika-mohansivakumar" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 hover:text-white"><Linkedin size={16} /> LinkedIn <ArrowUpRight size={14} /></a>

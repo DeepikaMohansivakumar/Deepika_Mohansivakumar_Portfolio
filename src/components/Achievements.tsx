@@ -8,7 +8,7 @@ export default function Achievements() {
         <motion.div initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="grid gap-8 sm:grid-cols-[0.8fr_1.2fr] sm:items-end">
           <div>
             <p className="eyebrow mb-7">06 / Achievements</p>
-            <h2 className="display-font text-[clamp(3.2rem,6.8vw,6.8rem)] leading-[0.86] tracking-[-0.05em]">Small steps.<br /><span className="italic text-[#75816c]">Meaningful milestones.</span></h2>
+            <h2 className="display-font section-title">Small steps.<br /><span className="italic text-[#75816c]">Meaningful milestones.</span></h2>
           </div>
           <p className="max-w-sm text-sm leading-7 text-[#74786f] sm:justify-self-end">Consistency, curiosity and milestones that shape my journey.</p>
         </motion.div>
@@ -23,7 +23,7 @@ export default function Achievements() {
             </div>
             <div className="relative z-10">
               <p className="eyebrow">Academic Topper</p>
-              <h3 className="display-font mt-3 text-4xl leading-[0.95] tracking-[-0.04em] sm:text-6xl">Paavai Engineering<br className="hidden sm:block" /> College</h3>
+              <h3 className="display-font mt-3 text-3xl leading-[0.98] tracking-[-0.035em] sm:text-4xl">Paavai Engineering<br className="hidden sm:block" /> College</h3>
               <p className="mt-4 text-sm text-[#62675f]">B.E. Computer Science and Engineering (AI &amp; ML)</p>
               <div className="mt-8 grid grid-cols-2 gap-5 border-t border-[#20231f]/10 pt-5 sm:grid-cols-3">
                 <div><p className="eyebrow !text-[9px]">Academic batch</p><p className="mt-2 font-mono text-sm">2023–2027</p></div>

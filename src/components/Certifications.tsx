@@ -15,7 +15,7 @@ export default function Certifications() {
         <div className="grid gap-8 sm:grid-cols-[0.7fr_1.3fr] sm:items-end">
           <div>
             <p className="eyebrow mb-7">07 / Certifications</p>
-            <h2 className="display-font text-[clamp(3.3rem,6.8vw,6.8rem)] leading-[0.86] tracking-[-0.05em]">Focused<br /><span className="italic text-[#75816c]">learning.</span></h2>
+            <h2 className="display-font section-title">Focused<br /><span className="italic text-[#75816c]">learning.</span></h2>
           </div>
           <p className="max-w-xs text-sm leading-7 text-[#74786f] sm:justify-self-end">Focused learning. Continuous growth.</p>
         </div>

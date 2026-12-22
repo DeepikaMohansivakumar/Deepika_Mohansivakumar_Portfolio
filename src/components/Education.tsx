@@ -8,7 +8,7 @@ export default function Education() {
         <div className="mb-12 flex flex-col justify-between gap-5 border-t border-white/15 pt-5 sm:mb-16 sm:flex-row sm:items-end">
           <div>
             <p className="eyebrow eyebrow-dark mb-6">05 / Education</p>
-            <h2 className="display-font text-[clamp(3rem,6vw,6rem)] leading-[0.86] tracking-[-0.05em]">Academic<br /><span className="italic text-[#aab69d]">foundation.</span></h2>
+            <h2 className="display-font section-title">Academic<br /><span className="italic text-[#aab69d]">foundation.</span></h2>
           </div>
           <p className="max-w-xs text-sm leading-7 text-[#b8beb3]">A foundation in computer science, with a focus on AI and machine learning.</p>
         </div>
