@@ -18,23 +18,23 @@ export default function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 text-ink hover:border-electric hover:text-electric dark:border-white/10 dark:text-white"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-[#f5f3ed] transition hover:border-[#aab69d] hover:text-[#aab69d]"
           >
             <Linkedin size={15} />
           </a>
           <a
-            href="https://github.com/DeepikaMohansivakumar" // TODO: replace with real GitHub URL
+            href="https://github.com/DeepikaMohansivakumar"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 text-ink hover:border-electric hover:text-electric dark:border-white/10 dark:text-white"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-[#f5f3ed] transition hover:border-[#aab69d] hover:text-[#aab69d]"
           >
             <Github size={15} />
           </a>
           <a
             href="mailto:deepika.mohansivakumar2006@gmail.com"
             aria-label="Email"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-black/10 text-ink hover:border-electric hover:text-electric dark:border-white/10 dark:text-white"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-[#f5f3ed] transition hover:border-[#aab69d] hover:text-[#aab69d]"
           >
             <Mail size={15} />
           </a>

@@ -13,7 +13,7 @@ export const projects: Project[] = [
       { label: 'Marketplace', items: ['Product listings', 'Price comparison', 'Order management'] },
       { label: 'Information', items: ['Live weather', 'Market price information', 'Order tracking'] },
     ],
-    github: 'https://github.com/DeepikaMohansivakumar/Virtual_Mandi',
+    github: 'https://github.com/murali-dharan04/Virtual-Mandi',
   },
   {
     id: 'credverify',
@@ -24,6 +24,7 @@ export const projects: Project[] = [
       'A certificate verification platform that addresses the difficulty of validating academic credentials and detecting forged or altered documents. CredVerify combines application-level verification with blockchain-backed credential integrity.',
     tech: ['Flask', 'React.js', 'SQLite', 'Ethereum', 'Solidity', 'Web3.py', 'SHA-256'],
     features: ['SHA-256 document hashing', 'Credential IDs', 'Tamper-resistant verification'],
+    github: 'https://github.com/DeepikaMohansivakumar/CredVerify',
   },
   {
     id: 'tsl-detection',
