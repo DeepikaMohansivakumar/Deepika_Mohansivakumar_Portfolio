@@ -2,7 +2,7 @@ import { Github, Linkedin, Mail } from 'lucide-react'
 
 export default function Footer() {
   return (
-    <footer className="border-t border-[#20231f]/10 bg-[#20231f] py-7 text-[#f5f3ed]">
+    <footer className="border-t border-white/10 bg-[#2b2025] py-7 text-[#f5f3ed]">
       <div className="mx-auto flex max-w-6xl flex-col items-center gap-4 px-6 text-center sm:flex-row sm:justify-between">
         <div className="space-y-2">
           <p className="font-mono text-xs text-[#b8beae]">
@@ -18,7 +18,7 @@ export default function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="LinkedIn"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-[#f5f3ed] transition hover:border-[#aab69d] hover:text-[#aab69d]"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-[#f5f3ed] transition hover:border-[#c0969c] hover:text-[#c0969c]"
           >
             <Linkedin size={15} />
           </a>
@@ -27,14 +27,14 @@ export default function Footer() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label="GitHub"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-[#f5f3ed] transition hover:border-[#aab69d] hover:text-[#aab69d]"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-[#f5f3ed] transition hover:border-[#c0969c] hover:text-[#c0969c]"
           >
             <Github size={15} />
           </a>
           <a
             href="mailto:deepika.mohansivakumar2006@gmail.com"
             aria-label="Email"
-            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-[#f5f3ed] transition hover:border-[#aab69d] hover:text-[#aab69d]"
+            className="flex h-9 w-9 items-center justify-center rounded-full border border-white/15 text-[#f5f3ed] transition hover:border-[#c0969c] hover:text-[#c0969c]"
           >
             <Mail size={15} />
           </a>

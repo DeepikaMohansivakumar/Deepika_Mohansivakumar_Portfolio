@@ -7,11 +7,11 @@ function ProjectArtwork({ id }: { id: string }) {
     return (
       <div className="project-art mandi-art relative flex h-full min-h-[330px] flex-col justify-between overflow-hidden p-7 sm:p-10">
         <div className="relative z-10 flex items-center justify-between">
-          <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-[#d9e1d0]/75">A marketplace with purpose</span>
-          <Sprout size={19} strokeWidth={1.4} className="text-[#dce7d2]" />
+          <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-[#e2d0d3]/75">A marketplace with purpose</span>
+          <Sprout size={19} strokeWidth={1.4} className="text-[#ebdade]" />
         </div>
         <div className="relative z-10">
-          <p className="display-font text-[clamp(3.5rem,7vw,6.6rem)] leading-[0.8] tracking-[-0.05em] text-[#f4f1e9]">Virtual<br /><span className="italic text-[#b8c5a9]">Mandi</span></p>
+          <p className="display-font text-[clamp(3.5rem,7vw,6.6rem)] leading-[0.8] tracking-[-0.05em] text-[#f4f1e9]">Virtual<br /><span className="italic text-[#cba7ad]">Mandi</span></p>
           <div className="mt-10 grid grid-cols-3 border-t border-white/20 pt-4">
             <span className="font-mono text-[9px] uppercase tracking-wider text-white/65">Listings</span>
             <span className="font-mono text-[9px] uppercase tracking-wider text-white/65">Price info</span>
@@ -58,9 +58,9 @@ function ProjectArtwork({ id }: { id: string }) {
       <div className="relative z-10 flex items-end justify-between gap-4">
         <p className="display-font max-w-sm text-[clamp(2.7rem,5.5vw,5.3rem)] leading-[0.88] tracking-[-0.04em] text-[#f4f1e9]">Tamil<br /><span className="italic text-[#d6c6a6]">Sign Language</span></p>
         <div className="gesture-rings relative mb-1 h-20 w-20 shrink-0 rounded-full border border-[#d6c6a6]/40 sm:h-28 sm:w-28">
-          <span className="absolute inset-3 rounded-full border border-[#d6c6a6]/35" />
-          <span className="absolute inset-6 rounded-full border border-[#d6c6a6]/30" />
-          <span className="absolute left-1/2 top-1/2 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#d6c6a6]" />
+        <span className="absolute inset-3 rounded-full border border-[#d6c6a6]/35" />
+        <span className="absolute inset-6 rounded-full border border-[#d6c6a6]/30" />
+        <span className="absolute left-1/2 top-1/2 h-2 w-2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#d6c6a6]" />
         </div>
       </div>
       <span className="relative z-10 border-t border-white/15 pt-4 font-mono text-[9px] uppercase tracking-[0.16em] text-white/60">Accessibility · Recognition</span>
@@ -75,7 +75,7 @@ export default function Projects() {
         <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="mb-14 flex flex-col justify-between gap-6 sm:mb-20 sm:flex-row sm:items-end">
           <div>
             <p className="eyebrow mb-7">03 / Selected work</p>
-            <h2 className="display-font section-title">Ideas made<br /><span className="italic text-[#75816c]">tangible.</span></h2>
+            <h2 className="display-font section-title">Ideas made<br /><span className="italic text-[#89505b]">tangible.</span></h2>
           </div>
           <p className="max-w-xs text-sm leading-7 text-[#74786f] sm:pb-2">
             Projects exploring software, emerging technologies and human-centred problem solving.
@@ -97,7 +97,7 @@ export default function Projects() {
                 <div className="flex items-center justify-between border-b border-[#20231f]/15 pb-4">
                   <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#858a80]">Project / 0{index + 1}</span>
                   {project.github ? (
-                    <a href={project.github} target="_blank" rel="noopener noreferrer" aria-label={`${project.title} GitHub repository`} className="inline-flex items-center gap-2 text-xs font-semibold text-[#4c5546] transition hover:text-[#75816c]">
+                    <a href={project.github} target="_blank" rel="noopener noreferrer" aria-label={`${project.title} GitHub repository`} className="inline-flex items-center gap-2 text-xs font-semibold text-[#563a40] transition hover:text-[#89505b]">
                       <Github size={15} /> Repository <ArrowUpRight size={14} />
                     </a>
                   ) : <span className="font-mono text-[9px] uppercase tracking-[0.12em] text-[#999d94]">Academic project</span>}

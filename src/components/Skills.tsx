@@ -3,20 +3,20 @@ import { skillGroups } from '../data/skills'
 
 export default function Skills() {
   return (
-    <section id="skills" className="relative overflow-hidden bg-[#e7e9e1] py-24 sm:py-32 lg:py-40">
+    <section id="skills" className="relative overflow-hidden bg-[#eee6e6] py-24 sm:py-32 lg:py-40">
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:gap-24">
           <motion.div initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
             <p className="eyebrow mb-7">02 / Skills</p>
             <h2 className="display-font section-title">
-              A growing<br /><span className="italic text-[#75816c]">toolkit.</span>
+              A growing<br /><span className="italic text-[#89505b]">toolkit.</span>
             </h2>
             <p className="mt-8 max-w-sm text-sm leading-7 text-[#6d7268]">
               Technologies and concepts I’ve worked with through coursework, self-directed learning and projects.
             </p>
-            <div className="mt-12 hidden h-40 w-40 items-center justify-center rounded-full border border-[#87917d]/35 lg:flex">
-              <span className="skill-orbit h-28 w-28 rounded-full border border-[#87917d]/45" />
-              <span className="absolute h-2 w-2 translate-x-12 -translate-y-12 rounded-full bg-[#75816c]" />
+            <div className="mt-12 hidden h-40 w-40 items-center justify-center rounded-full border border-[#a07a81]/35 lg:flex">
+              <span className="skill-orbit h-28 w-28 rounded-full border border-[#a07a81]/45" />
+              <span className="absolute h-2 w-2 translate-x-12 -translate-y-12 rounded-full bg-[#89505b]" />
             </div>
           </motion.div>
 

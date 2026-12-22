@@ -10,12 +10,12 @@ const certifications = [
 
 export default function Certifications() {
   return (
-    <section id="certifications" className="bg-[#e7e9e1] py-24 sm:py-32 lg:py-36">
+    <section id="certifications" className="bg-[#eee6e6] py-24 sm:py-32 lg:py-36">
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-12">
         <div className="grid gap-8 sm:grid-cols-[0.7fr_1.3fr] sm:items-end">
           <div>
             <p className="eyebrow mb-7">07 / Certifications</p>
-            <h2 className="display-font section-title">Focused<br /><span className="italic text-[#75816c]">learning.</span></h2>
+            <h2 className="display-font section-title">Focused<br /><span className="italic text-[#89505b]">learning.</span></h2>
           </div>
           <p className="max-w-xs text-sm leading-7 text-[#74786f] sm:justify-self-end">Focused learning. Continuous growth.</p>
         </div>
@@ -26,7 +26,7 @@ export default function Certifications() {
               className="credential-row group relative border-t border-[#20231f]/20 py-6 sm:py-8">
               <div className="flex items-center justify-between">
                 <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-[#858a80]">Credential / 0{index + 1}</span>
-                <BadgeCheck size={17} strokeWidth={1.4} className="text-[#75816c] transition-transform group-hover:rotate-12" />
+                <BadgeCheck size={17} strokeWidth={1.4} className="text-[#89505b] transition-transform group-hover:rotate-12" />
               </div>
               <h3 className="mt-7 max-w-md text-lg font-semibold leading-7 text-[#2e332d] sm:text-xl">{certification.title}</h3>
               <div className="mt-4 flex flex-wrap items-end justify-between gap-3">

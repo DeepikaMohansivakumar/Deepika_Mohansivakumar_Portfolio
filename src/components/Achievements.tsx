@@ -8,7 +8,7 @@ export default function Achievements() {
         <motion.div initial={{ opacity: 0, y: 18 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} className="grid gap-8 sm:grid-cols-[0.8fr_1.2fr] sm:items-end">
           <div>
             <p className="eyebrow mb-7">06 / Achievements</p>
-            <h2 className="display-font section-title">Small steps.<br /><span className="italic text-[#75816c]">Meaningful milestones.</span></h2>
+            <h2 className="display-font section-title">Small steps.<br /><span className="italic text-[#89505b]">Meaningful milestones.</span></h2>
           </div>
           <p className="max-w-sm text-sm leading-7 text-[#74786f] sm:justify-self-end">Consistency, curiosity and milestones that shape my journey.</p>
         </motion.div>
@@ -16,10 +16,10 @@ export default function Achievements() {
         <div className="mt-14 border-y border-[#20231f]/15 sm:mt-20">
           <motion.article initial={{ opacity: 0, y: 16 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}
             className="achievement-feature relative grid gap-8 overflow-hidden py-8 sm:grid-cols-[0.65fr_1.35fr] sm:py-12 lg:py-14">
-            <span className="achievement-watermark display-font pointer-events-none absolute -right-4 -top-20 select-none text-[18rem] leading-none text-[#75816c]/[0.06]" aria-hidden="true">01</span>
+            <span className="achievement-watermark display-font pointer-events-none absolute -right-4 -top-20 select-none text-[18rem] leading-none text-[#89505b]/[0.06]" aria-hidden="true">01</span>
             <div className="relative z-10 flex items-start justify-between sm:block">
               <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#858a80]">01 / Academic recognition</span>
-              <GraduationCap size={24} strokeWidth={1.4} className="text-[#75816c] sm:mt-14" />
+              <GraduationCap size={24} strokeWidth={1.4} className="text-[#89505b] sm:mt-14" />
             </div>
             <div className="relative z-10">
               <p className="eyebrow">Academic Topper</p>
@@ -37,13 +37,13 @@ export default function Achievements() {
             className="grid gap-8 border-t border-[#20231f]/15 py-8 sm:grid-cols-[0.65fr_1.35fr] sm:py-10">
             <div className="flex items-start justify-between sm:block">
               <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-[#858a80]">02 / Participation</span>
-              <Users size={22} strokeWidth={1.4} className="text-[#75816c] sm:mt-10" />
+              <Users size={22} strokeWidth={1.4} className="text-[#89505b] sm:mt-10" />
             </div>
             <div>
               <p className="eyebrow">36-Hour Hackathon</p>
               <div className="mt-3 flex flex-wrap items-baseline justify-between gap-4">
                 <h3 className="display-font text-3xl leading-tight tracking-[-0.03em] sm:text-4xl">Hack with GDG – Season 3</h3>
-                <span className="font-mono text-[9px] uppercase tracking-[0.15em] text-[#75816c]">Participant</span>
+                <span className="font-mono text-[9px] uppercase tracking-[0.15em] text-[#89505b]">Participant</span>
               </div>
               <p className="mt-4 text-sm text-[#62675f]">Google Developer Groups <span className="mx-2 text-[#a2a69d]">/</span> KSR College of Engineering</p>
             </div>

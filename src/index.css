@@ -15,11 +15,11 @@
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 82px; }
 body { margin: 0; min-width: 0; background: #f5f3ed; }
-::selection { color: #20231f; background: #c9d1c0; }
+::selection { color: #20231f; background: #e0c8cc; }
 section { scroll-margin-top: 76px; }
 a { -webkit-tap-highlight-color: transparent; }
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible {
-  outline: 2px solid #9ba98f;
+  outline: 2px solid #aa727d;
   outline-offset: 4px;
 }
 
@@ -31,19 +31,19 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   text-wrap: pretty;
 }
 .eyebrow {
-  color: #75816c;
+  color: #89505b;
   font-size: 0.66rem;
   font-weight: 700;
   line-height: 1.4;
   letter-spacing: 0.19em;
   text-transform: uppercase;
 }
-.eyebrow-dark { color: #b6c1ab; }
+.eyebrow-dark { color: #d3b9be; }
 
 .hero-section {
   background:
-    radial-gradient(ellipse at 82% 45%, rgba(114, 132, 105, 0.14), transparent 34%),
-    linear-gradient(118deg, #17211c 0%, #202923 52%, #18221d 100%);
+    radial-gradient(ellipse at 82% 45%, rgba(137, 80, 91, 0.19), transparent 34%),
+    linear-gradient(118deg, #261b20 0%, #322329 52%, #281c21 100%);
 }
 .hero-section::before {
   position: absolute;
@@ -57,8 +57,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .hero-orbit { animation: orbit-drift 32s linear infinite; }
 .hero-orbit-inner { animation-direction: reverse; animation-duration: 40s; }
 .hero-name-last { margin-left: -0.035em; }
-.hero-period { color: #aab69d; }
-.hero-photo-frame { box-shadow: 22px 24px 0 rgba(170, 182, 157, 0.12); }
+.hero-period { color: #c0969c; }
+.hero-photo-frame { box-shadow: 22px 24px 0 rgba(192, 150, 156, 0.14); }
 .hero-photo-frame img { display: block; }
 .social-link { min-width: 44px; min-height: 44px; }
 
@@ -69,7 +69,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   bottom: -7px;
   left: 0;
   height: 1px;
-  background: #aab69d;
+  background: #c0969c;
   content: "";
   transition: right 220ms ease;
 }
@@ -77,21 +77,21 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .site-nav { min-height: 54px; }
 
 .strength-row { transition: background-color 200ms ease, padding 200ms ease; }
-.strength-row:hover { background-color: rgba(122, 136, 112, 0.055); }
+.strength-row:hover { background-color: rgba(137, 80, 91, 0.055); }
 .skill-orbit { animation: orbit-drift 24s linear infinite; }
 .skill-list-row { transition: padding-left 220ms ease; }
 .skill-list-row:hover { padding-left: 0.5rem; }
 .skill-name { transition: color 200ms ease; }
-.skill-list-row:hover .skill-name { color: #343c31; }
+.skill-list-row:hover .skill-name { color: #49363a; }
 
-.project-visual { isolation: isolate; background: #232d27; }
+.project-visual { isolation: isolate; background: #302329; }
 .project-visual > div { transition: transform 450ms cubic-bezier(0.2, 0.7, 0.2, 1); }
 .project-visual:hover > div { transform: scale(1.018); }
-.mandi-art { background: linear-gradient(145deg, #34473d, #1d2c24 72%); }
+.mandi-art { background: linear-gradient(145deg, #573640, #35232a 72%); }
 .mandi-sun { animation: slow-pulse 8s ease-in-out infinite alternate; }
 .cred-art { background: linear-gradient(145deg, #433a4b, #29242f 72%); }
 .cred-lines { animation: orbit-drift 36s linear infinite; }
-.sign-art { background: linear-gradient(145deg, #45483c, #292d26 72%); }
+.sign-art { background: linear-gradient(145deg, #49343c, #2d2329 72%); }
 .gesture-rings { animation: slow-pulse 5s ease-in-out infinite alternate; }
 .project-visit { z-index: 3; }
 .education-entry-featured::before {
@@ -100,18 +100,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   left: 0;
   width: 3.25rem;
   height: 1px;
-  background: #aab69d;
+  background: #c0969c;
   content: "";
 }
 .credential-row { transition: padding-left 220ms ease, border-color 220ms ease; }
-.credential-row:hover { padding-left: 0.5rem; border-color: #75816c; }
+.credential-row:hover { padding-left: 0.5rem; border-color: #89505b; }
 
 @keyframes orbit-drift { to { transform: rotate(360deg); } }
 @keyframes slow-pulse { from { transform: scale(0.96); opacity: 0.65; } to { transform: scale(1.04); opacity: 1; } }
 
 @media (max-width: 640px) {
   .hero-name-last { font-size: 0.77em; }
-  .hero-photo-frame { box-shadow: 12px 14px 0 rgba(170, 182, 157, 0.12); }
+  .hero-photo-frame { box-shadow: 12px 14px 0 rgba(192, 150, 156, 0.14); }
 }
 
 @media (prefers-reduced-motion: reduce) {
